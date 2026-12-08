@@ -11,7 +11,7 @@ play_launch launch autosdv_launch autosdv.launch.yaml \
     map_path:=$PWD/lab3/map \
     use_gnss:=false \
     use_ntrip:=false \
-    pose_source:=ndt \
+    pose_source:=cuda_ndt \
     ndt_param_file:=$cfg/ndt_indoor_builtin.param.yaml \
     cuda_ndt_param_file:=$cfg/ndt_indoor_builtin.param.yaml \
     ndt_voxel_grid_param_file:=$cfg/localization/voxel_grid_robin_w.param.yaml \
