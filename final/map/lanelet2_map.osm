@@ -1,0 +1,945 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm generator="VMB">
+  <MetaInfo format_version="1" map_version="2" validation_version="1"/>
+  <node id="8" lat="" lon="">
+    <tag k="local_x" v="2.6775"/>
+    <tag k="local_y" v="0.9825"/>
+    <tag k="ele" v="-0.2026"/>
+  </node>
+  <node id="9" lat="" lon="">
+    <tag k="local_x" v="-5.0578"/>
+    <tag k="local_y" v="1.4259"/>
+    <tag k="ele" v="-0.1448"/>
+  </node>
+  <node id="11" lat="" lon="">
+    <tag k="local_x" v="2.6647"/>
+    <tag k="local_y" v="-0.0174"/>
+    <tag k="ele" v="-0.2026"/>
+  </node>
+  <node id="12" lat="" lon="">
+    <tag k="local_x" v="-5.0706"/>
+    <tag k="local_y" v="0.4261"/>
+    <tag k="ele" v="-0.1448"/>
+  </node>
+  <node id="15" lat="" lon="">
+    <tag k="local_x" v="-7.523"/>
+    <tag k="local_y" v="2.7414"/>
+    <tag k="ele" v="-0.1602"/>
+  </node>
+  <node id="16" lat="" lon="">
+    <tag k="local_x" v="-10.7722"/>
+    <tag k="local_y" v="2.7414"/>
+    <tag k="ele" v="-0.1387"/>
+  </node>
+  <node id="18" lat="" lon="">
+    <tag k="local_x" v="-7.523"/>
+    <tag k="local_y" v="1.7414"/>
+    <tag k="ele" v="-0.1602"/>
+  </node>
+  <node id="19" lat="" lon="">
+    <tag k="local_x" v="-10.7722"/>
+    <tag k="local_y" v="1.7414"/>
+    <tag k="ele" v="-0.1387"/>
+  </node>
+  <node id="22" lat="" lon="">
+    <tag k="local_x" v="-13.8655"/>
+    <tag k="local_y" v="1.7449"/>
+    <tag k="ele" v="-0.122"/>
+  </node>
+  <node id="23" lat="" lon="">
+    <tag k="local_x" v="-20.8848"/>
+    <tag k="local_y" v="1.7945"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="25" lat="" lon="">
+    <tag k="local_x" v="-13.8726"/>
+    <tag k="local_y" v="0.7449"/>
+    <tag k="ele" v="-0.122"/>
+  </node>
+  <node id="26" lat="" lon="">
+    <tag k="local_x" v="-20.8919"/>
+    <tag k="local_y" v="0.7945"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="38" lat="" lon="">
+    <tag k="local_x" v="-5.6649"/>
+    <tag k="local_y" v="1.7066"/>
+    <tag k="ele" v="-0.1467"/>
+  </node>
+  <node id="39" lat="" lon="">
+    <tag k="local_x" v="-6.5115"/>
+    <tag k="local_y" v="2.2522"/>
+    <tag k="ele" v="-0.1596"/>
+  </node>
+  <node id="41" lat="" lon="">
+    <tag k="local_x" v="-6.083"/>
+    <tag k="local_y" v="0.9444"/>
+    <tag k="ele" v="-0.1467"/>
+  </node>
+  <node id="42" lat="" lon="">
+    <tag k="local_x" v="-6.9075"/>
+    <tag k="local_y" v="1.3347"/>
+    <tag k="ele" v="-0.1596"/>
+  </node>
+  <node id="51" lat="" lon="">
+    <tag k="local_x" v="-11.983"/>
+    <tag k="local_y" v="2.0547"/>
+    <tag k="ele" v="-0.1345"/>
+  </node>
+  <node id="52" lat="" lon="">
+    <tag k="local_x" v="-12.9435"/>
+    <tag k="local_y" v="1.7624"/>
+    <tag k="ele" v="-0.1296"/>
+  </node>
+  <node id="54" lat="" lon="">
+    <tag k="local_x" v="-11.6918"/>
+    <tag k="local_y" v="1.0981"/>
+    <tag k="ele" v="-0.1345"/>
+  </node>
+  <node id="55" lat="" lon="">
+    <tag k="local_x" v="-12.6523"/>
+    <tag k="local_y" v="0.8057"/>
+    <tag k="ele" v="-0.1296"/>
+  </node>
+  <node id="71" lat="" lon="">
+    <tag k="local_x" v="-23.5531"/>
+    <tag k="local_y" v="-9.158"/>
+    <tag k="ele" v="-0.1225"/>
+  </node>
+  <node id="72" lat="" lon="">
+    <tag k="local_x" v="-24.2107"/>
+    <tag k="local_y" v="-9.3386"/>
+    <tag k="ele" v="-0.1408"/>
+  </node>
+  <node id="74" lat="" lon="">
+    <tag k="local_x" v="-22.7999"/>
+    <tag k="local_y" v="-10.2085"/>
+    <tag k="ele" v="-0.1225"/>
+  </node>
+  <node id="75" lat="" lon="">
+    <tag k="local_x" v="-24.4396"/>
+    <tag k="local_y" v="-10.2954"/>
+    <tag k="ele" v="-0.1408"/>
+  </node>
+  <node id="78" lat="" lon="">
+    <tag k="local_x" v="-25.003"/>
+    <tag k="local_y" v="-8.3793"/>
+    <tag k="ele" v="-0.1477"/>
+  </node>
+  <node id="79" lat="" lon="">
+    <tag k="local_x" v="-24.6955"/>
+    <tag k="local_y" v="-7.861"/>
+    <tag k="ele" v="-0.1383"/>
+  </node>
+  <node id="81" lat="" lon="">
+    <tag k="local_x" v="-25.9784"/>
+    <tag k="local_y" v="-8.4226"/>
+    <tag k="ele" v="-0.1477"/>
+  </node>
+  <node id="82" lat="" lon="">
+    <tag k="local_x" v="-25.6331"/>
+    <tag k="local_y" v="-7.4536"/>
+    <tag k="ele" v="-0.1383"/>
+  </node>
+  <node id="85" lat="" lon="">
+    <tag k="local_x" v="-23.3671"/>
+    <tag k="local_y" v="-7.4565"/>
+    <tag k="ele" v="-0.12"/>
+  </node>
+  <node id="86" lat="" lon="">
+    <tag k="local_x" v="-23.3359"/>
+    <tag k="local_y" v="-8.519"/>
+    <tag k="ele" v="-0.1173"/>
+  </node>
+  <node id="88" lat="" lon="">
+    <tag k="local_x" v="-22.3675"/>
+    <tag k="local_y" v="-7.4271"/>
+    <tag k="ele" v="-0.12"/>
+  </node>
+  <node id="89" lat="" lon="">
+    <tag k="local_x" v="-22.2988"/>
+    <tag k="local_y" v="-9.0829"/>
+    <tag k="ele" v="-0.1173"/>
+  </node>
+  <node id="92" lat="" lon="">
+    <tag k="local_x" v="-22.374"/>
+    <tag k="local_y" v="-5.8952"/>
+    <tag k="ele" v="-0.1148"/>
+  </node>
+  <node id="93" lat="" lon="">
+    <tag k="local_x" v="-22.5503"/>
+    <tag k="local_y" v="24.3343"/>
+    <tag k="ele" v="-0.1287"/>
+  </node>
+  <node id="95" lat="" lon="">
+    <tag k="local_x" v="-23.4238"/>
+    <tag k="local_y" v="-5.8731"/>
+    <tag k="ele" v="-0.1148"/>
+  </node>
+  <node id="96" lat="" lon="">
+    <tag k="local_x" v="-23.3305"/>
+    <tag k="local_y" v="24.3139"/>
+    <tag k="ele" v="-0.1287"/>
+  </node>
+  <node id="111" lat="" lon="">
+    <tag k="local_x" v="-25.507"/>
+    <tag k="local_y" v="-9.9976"/>
+    <tag k="ele" v="-0.1408"/>
+  </node>
+  <node id="112" lat="" lon="">
+    <tag k="local_x" v="-25.8805"/>
+    <tag k="local_y" v="-9.384"/>
+    <tag k="ele" v="-0.1408"/>
+  </node>
+  <node id="113" lat="" lon="">
+    <tag k="local_x" v="-24.7764"/>
+    <tag k="local_y" v="-9.3148"/>
+    <tag k="ele" v="-0.1408"/>
+  </node>
+  <node id="114" lat="" lon="">
+    <tag k="local_x" v="-25.0619"/>
+    <tag k="local_y" v="-9.0093"/>
+    <tag k="ele" v="-0.1408"/>
+  </node>
+  <node id="124" lat="" lon="">
+    <tag k="local_x" v="-24.4026"/>
+    <tag k="local_y" v="-7.5649"/>
+    <tag k="ele" v="-0.1231"/>
+  </node>
+  <node id="125" lat="" lon="">
+    <tag k="local_x" v="-23.417"/>
+    <tag k="local_y" v="-7.0084"/>
+    <tag k="ele" v="-0.1166"/>
+  </node>
+  <node id="127" lat="" lon="">
+    <tag k="local_x" v="-24.8336"/>
+    <tag k="local_y" v="-6.7674"/>
+    <tag k="ele" v="-0.1231"/>
+  </node>
+  <node id="128" lat="" lon="">
+    <tag k="local_x" v="-24.0288"/>
+    <tag k="local_y" v="-6.2257"/>
+    <tag k="ele" v="-0.1166"/>
+  </node>
+  <node id="166" lat="" lon="">
+    <tag k="local_x" v="-20.7753"/>
+    <tag k="local_y" v="25.2624"/>
+    <tag k="ele" v="-0.1192"/>
+  </node>
+  <node id="167" lat="" lon="">
+    <tag k="local_x" v="3.5667"/>
+    <tag k="local_y" v="25.2235"/>
+    <tag k="ele" v="-0.1022"/>
+  </node>
+  <node id="169" lat="" lon="">
+    <tag k="local_x" v="-20.7923"/>
+    <tag k="local_y" v="26.2622"/>
+    <tag k="ele" v="-0.1192"/>
+  </node>
+  <node id="170" lat="" lon="">
+    <tag k="local_x" v="3.5497"/>
+    <tag k="local_y" v="26.2234"/>
+    <tag k="ele" v="-0.1022"/>
+  </node>
+  <node id="173" lat="" lon="">
+    <tag k="local_x" v="-23.2182"/>
+    <tag k="local_y" v="24.9462"/>
+    <tag k="ele" v="-0.1287"/>
+  </node>
+  <node id="174" lat="" lon="">
+    <tag k="local_x" v="-23.0114"/>
+    <tag k="local_y" v="25.4215"/>
+    <tag k="ele" v="-0.1287"/>
+  </node>
+  <node id="175" lat="" lon="">
+    <tag k="local_x" v="-22.6196"/>
+    <tag k="local_y" v="25.8643"/>
+    <tag k="ele" v="-0.1287"/>
+  </node>
+  <node id="176" lat="" lon="">
+    <tag k="local_x" v="-22.1725"/>
+    <tag k="local_y" v="26.1392"/>
+    <tag k="ele" v="-0.1287"/>
+  </node>
+  <node id="177" lat="" lon="">
+    <tag k="local_x" v="-22.5226"/>
+    <tag k="local_y" v="24.5922"/>
+    <tag k="ele" v="-0.1287"/>
+  </node>
+  <node id="178" lat="" lon="">
+    <tag k="local_x" v="-22.3207"/>
+    <tag k="local_y" v="24.9199"/>
+    <tag k="ele" v="-0.1287"/>
+  </node>
+  <node id="179" lat="" lon="">
+    <tag k="local_x" v="-22.0752"/>
+    <tag k="local_y" v="25.1143"/>
+    <tag k="ele" v="-0.1287"/>
+  </node>
+  <node id="180" lat="" lon="">
+    <tag k="local_x" v="-21.7192"/>
+    <tag k="local_y" v="25.2479"/>
+    <tag k="ele" v="-0.1287"/>
+  </node>
+  <node id="191" lat="" lon="">
+    <tag k="local_x" v="-13.2612"/>
+    <tag k="local_y" v="26.2502"/>
+    <tag k="ele" v="-0.1107"/>
+  </node>
+  <node id="192" lat="" lon="">
+    <tag k="local_x" v="-13.2628"/>
+    <tag k="local_y" v="25.2504"/>
+    <tag k="ele" v="-0.1107"/>
+  </node>
+  <node id="198" lat="" lon="">
+    <tag k="local_x" v="-11.2945"/>
+    <tag k="local_y" v="26.2471"/>
+    <tag k="ele" v="-0.1064"/>
+  </node>
+  <node id="199" lat="" lon="">
+    <tag k="local_x" v="-11.2961"/>
+    <tag k="local_y" v="25.2473"/>
+    <tag k="ele" v="-0.1064"/>
+  </node>
+  <node id="213" lat="" lon="">
+    <tag k="local_x" v="-23.6078"/>
+    <tag k="local_y" v="-6.0461"/>
+    <tag k="ele" v="-0.1154"/>
+  </node>
+  <node id="216" lat="" lon="">
+    <tag k="local_x" v="-22.6212"/>
+    <tag k="local_y" v="-5.9977"/>
+    <tag k="ele" v="-0.1154"/>
+  </node>
+  <node id="261" lat="" lon="">
+    <tag k="local_x" v="-21.2374"/>
+    <tag k="local_y" v="0.7742"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="262" lat="" lon="">
+    <tag k="local_x" v="-21.6519"/>
+    <tag k="local_y" v="0.6787"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="263" lat="" lon="">
+    <tag k="local_x" v="-22.0089"/>
+    <tag k="local_y" v="0.5324"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="264" lat="" lon="">
+    <tag k="local_x" v="-22.3382"/>
+    <tag k="local_y" v="0.3314"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="265" lat="" lon="">
+    <tag k="local_x" v="-22.6316"/>
+    <tag k="local_y" v="0.0806"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="266" lat="" lon="">
+    <tag k="local_x" v="-22.8261"/>
+    <tag k="local_y" v="-0.2135"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="267" lat="" lon="">
+    <tag k="local_x" v="-22.8489"/>
+    <tag k="local_y" v="-0.5437"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="271" lat="" lon="">
+    <tag k="local_x" v="-21.467"/>
+    <tag k="local_y" v="1.7475"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="272" lat="" lon="">
+    <tag k="local_x" v="-21.9577"/>
+    <tag k="local_y" v="1.6294"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="273" lat="" lon="">
+    <tag k="local_x" v="-22.4608"/>
+    <tag k="local_y" v="1.4215"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="274" lat="" lon="">
+    <tag k="local_x" v="-22.9245"/>
+    <tag k="local_y" v="1.1365"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="275" lat="" lon="">
+    <tag k="local_x" v="-23.3371"/>
+    <tag k="local_y" v="0.7817"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="276" lat="" lon="">
+    <tag k="local_x" v="-23.6882"/>
+    <tag k="local_y" v="0.3662"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="277" lat="" lon="">
+    <tag k="local_x" v="-23.8579"/>
+    <tag k="local_y" v="-0.4554"/>
+    <tag k="ele" v="-0.1207"/>
+  </node>
+  <node id="284" lat="" lon="">
+    <tag k="local_x" v="-22.8261"/>
+    <tag k="local_y" v="-1.8049"/>
+    <tag k="ele" v="-0.118"/>
+  </node>
+  <node id="285" lat="" lon="">
+    <tag k="local_x" v="-23.7757"/>
+    <tag k="local_y" v="-1.9616"/>
+    <tag k="ele" v="-0.118"/>
+  </node>
+  <way id="10">
+    <nd ref="8"/>
+    <nd ref="9"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="13">
+    <nd ref="11"/>
+    <nd ref="12"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="17">
+    <nd ref="15"/>
+    <nd ref="16"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="20">
+    <nd ref="18"/>
+    <nd ref="19"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="24">
+    <nd ref="22"/>
+    <nd ref="23"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="27">
+    <nd ref="25"/>
+    <nd ref="26"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="40">
+    <nd ref="38"/>
+    <nd ref="39"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="43">
+    <nd ref="41"/>
+    <nd ref="42"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="45">
+    <nd ref="12"/>
+    <nd ref="41"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="46">
+    <nd ref="9"/>
+    <nd ref="38"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="48">
+    <nd ref="42"/>
+    <nd ref="18"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="49">
+    <nd ref="39"/>
+    <nd ref="15"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="53">
+    <nd ref="51"/>
+    <nd ref="52"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="56">
+    <nd ref="54"/>
+    <nd ref="55"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="58">
+    <nd ref="19"/>
+    <nd ref="54"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="59">
+    <nd ref="16"/>
+    <nd ref="51"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="61">
+    <nd ref="55"/>
+    <nd ref="25"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="62">
+    <nd ref="52"/>
+    <nd ref="22"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="73">
+    <nd ref="71"/>
+    <nd ref="72"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="76">
+    <nd ref="74"/>
+    <nd ref="75"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="80">
+    <nd ref="78"/>
+    <nd ref="79"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="83">
+    <nd ref="81"/>
+    <nd ref="82"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="87">
+    <nd ref="85"/>
+    <nd ref="86"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="90">
+    <nd ref="88"/>
+    <nd ref="89"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="94">
+    <nd ref="92"/>
+    <nd ref="93"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="97">
+    <nd ref="95"/>
+    <nd ref="96"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="108">
+    <nd ref="89"/>
+    <nd ref="74"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="109">
+    <nd ref="86"/>
+    <nd ref="71"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="115">
+    <nd ref="75"/>
+    <nd ref="111"/>
+    <nd ref="112"/>
+    <nd ref="81"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="116">
+    <nd ref="72"/>
+    <nd ref="113"/>
+    <nd ref="114"/>
+    <nd ref="78"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="126">
+    <nd ref="124"/>
+    <nd ref="125"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="129">
+    <nd ref="127"/>
+    <nd ref="128"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="131">
+    <nd ref="82"/>
+    <nd ref="127"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="132">
+    <nd ref="79"/>
+    <nd ref="124"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="134">
+    <nd ref="128"/>
+    <nd ref="95"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="135">
+    <nd ref="125"/>
+    <nd ref="92"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="181">
+    <nd ref="96"/>
+    <nd ref="173"/>
+    <nd ref="174"/>
+    <nd ref="175"/>
+    <nd ref="176"/>
+    <nd ref="169"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="182">
+    <nd ref="93"/>
+    <nd ref="177"/>
+    <nd ref="178"/>
+    <nd ref="179"/>
+    <nd ref="180"/>
+    <nd ref="166"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="193">
+    <nd ref="169"/>
+    <nd ref="191"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="195">
+    <nd ref="166"/>
+    <nd ref="192"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="200">
+    <nd ref="191"/>
+    <nd ref="198"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="201">
+    <nd ref="198"/>
+    <nd ref="170"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="202">
+    <nd ref="192"/>
+    <nd ref="199"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="203">
+    <nd ref="199"/>
+    <nd ref="167"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="219">
+    <nd ref="216"/>
+    <nd ref="88"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="220">
+    <nd ref="213"/>
+    <nd ref="85"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="286">
+    <nd ref="26"/>
+    <nd ref="261"/>
+    <nd ref="262"/>
+    <nd ref="263"/>
+    <nd ref="264"/>
+    <nd ref="265"/>
+    <nd ref="266"/>
+    <nd ref="267"/>
+    <nd ref="284"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="287">
+    <nd ref="284"/>
+    <nd ref="216"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="288">
+    <nd ref="23"/>
+    <nd ref="271"/>
+    <nd ref="272"/>
+    <nd ref="273"/>
+    <nd ref="274"/>
+    <nd ref="275"/>
+    <nd ref="276"/>
+    <nd ref="277"/>
+    <nd ref="285"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <way id="289">
+    <nd ref="285"/>
+    <nd ref="213"/>
+    <tag k="type" v="line_thin"/>
+    <tag k="subtype" v="solid"/>
+  </way>
+  <relation id="14">
+    <member type="way" role="left" ref="13"/>
+    <member type="way" role="right" ref="10"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="21">
+    <member type="way" role="left" ref="20"/>
+    <member type="way" role="right" ref="17"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="28">
+    <member type="way" role="left" ref="27"/>
+    <member type="way" role="right" ref="24"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="44">
+    <member type="way" role="left" ref="43"/>
+    <member type="way" role="right" ref="40"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="47">
+    <member type="way" role="left" ref="45"/>
+    <member type="way" role="right" ref="46"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="50">
+    <member type="way" role="left" ref="48"/>
+    <member type="way" role="right" ref="49"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="57">
+    <member type="way" role="left" ref="56"/>
+    <member type="way" role="right" ref="53"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="60">
+    <member type="way" role="left" ref="58"/>
+    <member type="way" role="right" ref="59"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="63">
+    <member type="way" role="left" ref="61"/>
+    <member type="way" role="right" ref="62"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="77">
+    <member type="way" role="left" ref="76"/>
+    <member type="way" role="right" ref="73"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="84">
+    <member type="way" role="left" ref="83"/>
+    <member type="way" role="right" ref="80"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="91">
+    <member type="way" role="left" ref="90"/>
+    <member type="way" role="right" ref="87"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="98">
+    <member type="way" role="left" ref="97"/>
+    <member type="way" role="right" ref="94"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="110">
+    <member type="way" role="left" ref="108"/>
+    <member type="way" role="right" ref="109"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="117">
+    <member type="way" role="left" ref="115"/>
+    <member type="way" role="right" ref="116"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="130">
+    <member type="way" role="left" ref="129"/>
+    <member type="way" role="right" ref="126"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="133">
+    <member type="way" role="left" ref="131"/>
+    <member type="way" role="right" ref="132"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="136">
+    <member type="way" role="left" ref="134"/>
+    <member type="way" role="right" ref="135"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="172">
+    <member type="way" role="left" ref="193"/>
+    <member type="way" role="right" ref="195"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="183">
+    <member type="way" role="left" ref="181"/>
+    <member type="way" role="right" ref="182"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="197">
+    <member type="way" role="left" ref="200"/>
+    <member type="way" role="right" ref="202"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="204">
+    <member type="way" role="left" ref="201"/>
+    <member type="way" role="right" ref="203"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="10.8"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="221">
+    <member type="way" role="left" ref="219"/>
+    <member type="way" role="right" ref="220"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="283">
+    <member type="way" role="left" ref="286"/>
+    <member type="way" role="right" ref="288"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+  <relation id="290">
+    <member type="way" role="left" ref="287"/>
+    <member type="way" role="right" ref="289"/>
+    <tag k="type" v="lanelet"/>
+    <tag k="subtype" v="road"/>
+    <tag k="speed_limit" v="3.6"/>
+    <tag k="location" v="urban"/>
+    <tag k="one_way" v="yes"/>
+  </relation>
+</osm>
