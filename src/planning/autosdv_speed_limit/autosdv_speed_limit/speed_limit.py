@@ -20,8 +20,8 @@ import os
 import sys
 from typing import Optional, Tuple
 
-DEFAULT_KMH = 3.0              # the shipped config/speed_limit.yaml
-MAX_KMH = 10.0                 # never raise the RC car above it (Lab 3: the lanelets' maximum)
+DEFAULT_KMH = 3.0              # fallback if config/speed_limit.yaml is unreadable
+MAX_KMH = 12.0                 # raised from 10.0 so Final Project Challenge 4 can reach 3.0 m/s (10.8 km/h)
 NODE = 'autosdv_speed_limit'
 KEY = 'max_speed_kmh'
 TOPIC = '/planning/scenario_planning/max_velocity_default'

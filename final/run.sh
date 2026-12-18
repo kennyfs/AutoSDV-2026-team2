@@ -1,9 +1,9 @@
 #!/bin/bash
 # Final project: launch Autoware on final/map for Team 2 (car_b).
 # Mirrors lab3/run.sh with map_path pointed at final/map. Extra KEY:=VALUE
-# arguments are forwarded to play_launch (e.g. `final/run.sh use_speed_limit:=false`
-# to let lanelet speed_limit tags exceed the 10 km/h autosdv_speed_limit cap for
-# Challenge 4's 3 m/s sprint).
+# arguments are forwarded to play_launch (e.g. `final/run.sh use_speed_limit:=false`).
+# speed_limit.yaml defaults to 10.8 km/h (3.0 m/s) for Challenge 4 while Segments 1-3
+# and the speed bump remain capped at 3.6 km/h (1.0 m/s) by their lanelet speed_limit tags.
 set -e
 cd "$(git rev-parse --show-toplevel)"
 cfg=$PWD/src/lab/autosdv_lab3/config
