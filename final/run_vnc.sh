@@ -19,7 +19,19 @@
 # stops both.
 cd "$(git rev-parse --show-toplevel)" || exit 1
 VNC_DISPLAY=${VNC_DISPLAY:-:2}
-VNC_XAUTHORITY=${VNC_XAUTHORITY:-/run/user/$(id -u)/gdm/Xauthority}
+# The cookie file is the one that display's Xvnc was started with (-auth): :2 on car B
+# uses gdm's, a `vncserver :1` started from a shell uses ~/.Xauthority.
+if [ -z "${VNC_XAUTHORITY:-}" ]; then
+    VNC_XAUTHORITY=$(ps -C Xvnc -o args= | awk -v d="$VNC_DISPLAY" \
+        '$2 == d { for (i = 1; i < NF; i++) if ($i == "-auth") print $(i + 1) }' | head -1)
+    VNC_XAUTHORITY=${VNC_XAUTHORITY:-$HOME/.Xauthority}
+fi
+if command -v xset >/dev/null && ! DISPLAY="$VNC_DISPLAY" XAUTHORITY="$VNC_XAUTHORITY" xset q >/dev/null 2>&1; then
+    echo "run_vnc.sh: cannot open X display $VNC_DISPLAY with XAUTHORITY=$VNC_XAUTHORITY;" >&2
+    echo "  is a VNC server running there (pgrep -a -x Xvnc)? set VNC_DISPLAY / VNC_XAUTHORITY" >&2
+    exit 1
+fi
+echo "run_vnc.sh: RViz on $VNC_DISPLAY (XAUTHORITY=$VNC_XAUTHORITY) in 10 s"
 
 # RViz in the background (a background job ignores the terminal's Ctrl-C, so it is
 # stopped explicitly below); the stack in the foreground, where Ctrl-C reaches it as
