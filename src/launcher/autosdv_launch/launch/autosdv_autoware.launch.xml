@@ -81,6 +81,7 @@
   <!-- Vehicle -->
   <arg name="vehicle_id" description="REQUIRED: which car (individual_params/config/VEHICLE_ID); autosdv.launch.yaml and the sims pass it, no environment fallback"/>
   <arg name="launch_vehicle_interface" default="true" description="launch vehicle interface"/>
+  <arg name="sensor_calibration_dir" default="" description="folder holding sensors_calibration.yaml and sensor_kit_calibration.yaml for the URDF (the sensors' TF); empty = individual_params/config/VEHICLE_ID/SENSOR_MODEL"/>
   <!-- Control -->
   <arg name="check_external_emergency_heartbeat" default="false"/>
   <!-- Map -->
@@ -185,7 +186,7 @@
       <arg name="sensor_model" value="$(var sensor_model)"/>
       <arg name="vehicle_id" value="$(var vehicle_id)"/>
       <arg name="launch_vehicle_interface" value="$(var launch_vehicle_interface)"/>
-      <arg name="config_dir" value="$(find-pkg-share individual_params)/config/$(var vehicle_id)/$(var sensor_model)"/>
+      <arg name="config_dir" value="$(eval &quot;'$(var sensor_calibration_dir)' or '$(find-pkg-share individual_params)/config/$(var vehicle_id)/$(var sensor_model)'&quot;)"/>
       <!-- AutoSDV: Use autosdv_launch config for vehicle parameters -->
       <arg name="raw_vehicle_cmd_converter_param_path" value="$(find-pkg-share autosdv_launch)/config/vehicle/raw_vehicle_cmd_converter/raw_vehicle_cmd_converter.param.yaml"/>
     </include>

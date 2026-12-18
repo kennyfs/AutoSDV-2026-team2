@@ -14,6 +14,14 @@ launch:
 - include:
     file: "$(find-pkg-share individual_params)/config/$(var vehicle_id)/autosdv.preset.yaml"
 
+# The sensors' TF (the URDF's sensors_calibration.yaml and sensor_kit_calibration.yaml)
+# from another folder than the car's individual_params, which teams may not commit to
+# (a submodule). Empty: individual_params/config/<vehicle_id>/<sensor_model>.
+- arg:
+    name: sensor_calibration_dir
+    default: ""
+    description: "Folder with sensors_calibration.yaml and sensor_kit_calibration.yaml; empty = the car's individual_params"
+
 - arg:
     name: is_simulation
     default: "false"
@@ -309,6 +317,9 @@ launch:
     -
       name: vehicle_id
       value: $(var vehicle_id)
+    -
+      name: sensor_calibration_dir
+      value: $(var sensor_calibration_dir)
     -
       name: vehicle_model
       value: $(var vehicle_model)

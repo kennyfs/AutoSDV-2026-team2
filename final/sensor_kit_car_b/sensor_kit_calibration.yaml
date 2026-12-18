@@ -1,0 +1,96 @@
+# Team 2: a copy of individual_params/config/car_b/autosdv_sensor_kit/sensor_kit_calibration.yaml
+# at the pinned submodule commit, unchanged; only sensors_calibration.yaml beside it differs.
+# Car B: COPIED FROM config/default/autosdv_sensor_kit/sensor_kit_calibration.yaml, NOT MEASURED
+# ON THIS CAR. Each instance starts from the kit default; replace these
+# values with car B's own once measured, and do not trust them before.
+#
+sensor_kit_base_link:
+  cube1: # Blickfeld Cube 1 LiDAR
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    roll: 0.0
+    pitch: 0.0
+    yaw: 0.0
+  vlp32c: # Velodyne VLP-32C LiDAR
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    roll: 0.0
+    pitch: 0.0
+    # Mounting yaw, -12.66 deg. Derived from replay, not measured on the
+    # vehicle: with yaw 0.0 the localised heading sat 12.66 deg (sd 2.7, n=88)
+    # off the vehicle's own direction of travel on straight segments, which a
+    # car cannot do, and correcting it drops that to 0.07 deg and cuts NDT's
+    # per-frame correction from 0.127 m to 0.049 m. Replace with a measured
+    # extrinsic when the vehicle is next available; x/y/z here are still
+    # unmeasured. See docs/reports/cuda-ndt-coss-replay.md.
+    yaw: -0.2210
+  vlp16: # Velodyne VLP-16 LiDAR, initially mounted at the VLP-32C pose
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    roll: 0.0
+    pitch: 0.0
+    yaw: -0.2210
+  robin_w: # Seyond Robin-W LiDAR
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    # Rotation to convert from Robin-W coords (X:up, Y:right, Z:forward) to ROS coords (X:forward, Y:left, Z:up)
+    # Robin-W: [X:up, Y:right, Z:forward] -> ROS: [X:forward, Y:left, Z:up]
+    # Step 1: Rotate -90° around Y-axis (pitch = -π/2) to bring X from up to forward, Z from forward to down
+    # Step 2: Rotate 180° around X-axis (roll = π) to flip Z from down to up, Y from right to left
+    roll: 3.14159
+    pitch: -1.5708
+    yaw: 0.0
+  # Measured on car B 2026-11-06 (was a placeholder: 0.05, 0, 0.1, level).
+  zedxm_camera_link:
+    x: 0.072
+    y: -0.009
+    z: -0.14
+    roll: 0.002
+    pitch: 0.0
+    yaw: 0.012
+  imu_link:
+    x: 0.000000
+    y: 0.000000
+    z: -0.055
+    roll: 0.000000
+    pitch: 0.00000
+    yaw: 0.000000
+  gnss_base_link:
+    x: 0.000000
+    y: 0.000000
+    z: 0.055  # random value
+    roll: 0.000000
+    pitch: 0.00000
+    yaw: 0.000000
+  usb_camera_front:
+    x: 0.5      # 50cm forward from sensor_kit_base
+    y: 0.0      # centered
+    z: 0.3      # 30cm up
+    roll: 0.0
+    pitch: 0.0
+    yaw: 0.0    # facing forward
+  usb_camera_rear:
+    x: -0.5     # 50cm backward from sensor_kit_base
+    y: 0.0      # centered
+    z: 0.3      # 30cm up
+    roll: 0.0
+    pitch: 0.0
+    yaw: 3.14159 # facing backward (180 degrees)
+  usb_camera_left:
+    x: 0.0      # centered front-back
+    y: 0.4      # 40cm to the left
+    z: 0.3      # 30cm up
+    roll: 0.0
+    pitch: 0.0
+    yaw: 1.5708 # facing left (90 degrees)
+  usb_camera_right:
+    x: 0.0      # centered front-back
+    y: -0.4     # 40cm to the right
+    z: 0.3      # 30cm up
+    roll: 0.0
+    pitch: 0.0
+    yaw: -1.5708 # facing right (-90 degrees)

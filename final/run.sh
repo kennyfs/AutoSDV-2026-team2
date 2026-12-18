@@ -10,6 +10,7 @@ cfg=$PWD/src/lab/autosdv_lab3/config
 if [ -n "$DISPLAY" ]; then rviz=true; else rviz=false; fi
 play_launch launch autosdv_launch autosdv.launch.yaml \
     vehicle_id:=car_b \
+    sensor_calibration_dir:=$PWD/final/sensor_kit_car_b \
     map_path:=$PWD/final/map \
     use_gnss:=false \
     use_ntrip:=false \

@@ -1,0 +1,25 @@
+# Team 2, car B: the sensor kit's mounting on the car, used through
+# final/run.sh's sensor_calibration_dir (individual_params is a submodule we
+# cannot commit to). sensor_kit_calibration.yaml beside it is car B's unchanged.
+#
+# individual_params had 0 everywhere ("NOT MEASURED"), which put base_link (the
+# rear axle on the ground) at the Robin-W itself. The ground filter then took the
+# floor to be at the lidar's height, and an obstacle closer than ~1.4 m was
+# classified as ground and dropped: in rosbag2_2026_12_18-13_22_25 obstacle_stop
+# lost the Segment 3 obstacle at 90.35 s and the car drove on into it.
+#
+# z 0.28: from that bag, two ways: the raw floor plane while parked (0.298 m below
+#   the lidar) and NDT's lidar z against the map's floor (0.128 - (-0.15) = 0.28).
+#   A ruler gave ~0.20 m to the housing; the points' origin is what counts here.
+# x 0.27: rear axle to the lidar, measured by hand as 0.25-0.30 m.
+# The lidar also reads ~2.7-2.8 deg nose-down (same two ways); left at 0 for now:
+# z alone recovers the obstacle points in a ground-filter replay of that bag.
+#
+base_link:
+  sensor_kit_base_link:
+    x: 0.27
+    y: 0.0
+    z: 0.28
+    roll: 0.0
+    pitch: 0.0
+    yaw: 0.0
