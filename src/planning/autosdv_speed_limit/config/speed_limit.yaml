@@ -8,6 +8,6 @@
 #
 # On each lanelet the car drives at no more than the lower of this limit and the
 # lanelet's own speed_limit (set in Vector Map Builder).
-# Final project: 10.8 km/h (3.0 m/s) allows Challenge 4 (LL 204) to hit 3.0 m/s while
-# Segments 1-3 and the speed bump remain capped at 3.6 km/h (1.0 m/s) by their lanelets.
-max_speed_kmh: 12.0  # at most MAX_KMH (12) in speed_limit.py; a larger value is rejected and 3 km/h used
+# Final project: 15.0 km/h (4.17 m/s) matches LL 204's lanelet limit so Challenge 4 can exceed
+# 3.0 m/s cleanly, while Segments 1-3 remain capped at 3.6 km/h (1.0 m/s) by their lanelets.
+max_speed_kmh: 15.0

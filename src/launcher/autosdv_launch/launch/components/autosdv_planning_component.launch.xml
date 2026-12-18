@@ -13,7 +13,11 @@
 
        Re-diff against upstream after an Autoware upgrade. -->
   <arg name="planning_profile" default="stock" description="stock or rc (config/planning_rc/)"/>
-  <arg name="common_param_path" default="$(find-pkg-share autoware_launch)/config/planning/scenario_planning/common/common.param.yaml"/>
+  <arg name="common_param_path" default="" description="empty = planning_rc/common.param.yaml when planning_profile is rc, else autoware_launch's"/>
+  <let
+    name="resolved_common_param_path"
+    value="$(eval &quot;'$(var common_param_path)' if '$(var common_param_path)' != '' else ('$(find-pkg-share autosdv_launch)/config/planning_rc/common.param.yaml' if '$(var planning_profile)' == 'rc' else '$(find-pkg-share autoware_launch)/config/planning/scenario_planning/common/common.param.yaml')&quot;)"
+  />
   <!-- upstream declares this in autoware.launch.xml and the component inherits it by scope -->
   <arg name="pointcloud_container_name" default="pointcloud_container"/>
   <!-- NOTE: optional parameters are written here -->
@@ -54,7 +58,7 @@
 
     <!-- common -->
     <arg name="common_config_path" value="$(find-pkg-share autoware_launch)/config/planning/scenario_planning/common"/>
-    <arg name="common_param_path" value="$(var common_param_path)"/>
+    <arg name="common_param_path" value="$(var resolved_common_param_path)"/>
     <arg name="nearest_search_param_path" value="$(var common_config_path)/nearest_search.param.yaml"/>
     <arg name="costmap_generator_param_path" value="$(var common_config_path)/costmap_generator.param.yaml"/>
 
