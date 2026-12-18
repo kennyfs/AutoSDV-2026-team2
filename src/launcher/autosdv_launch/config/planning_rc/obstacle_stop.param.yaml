@@ -54,7 +54,12 @@
       obstacle_filtering: # All parameters under this namespace can be set for each object type. If you want to set a value different from the default, please add a line.
         check_inside: # If true, the planner checks if the obstacle is inside the ego's footprint; can be tuned for each object type
           default: true
-          pointcloud: false
+          # AutoSDV car B: stop on the obstacle points themselves, not only on tracked objects.
+          # The tracker dropped the obstacle on and off while driving (2026-12-18 15:36:48-59,
+          # six times in 11 s), each loss over min_off_duration cancelled the stop, and the car
+          # drove into it; the points stay in /perception/obstacle_segmentation/pointcloud at
+          # every distance (static test, 0.5-1.2 m from the lidar). Same footprint + lateral_margin.
+          pointcloud: true
         check_outside: # If true, the planner checks if the obstacle is outside the ego's footprint. pointcloud obstacles are not supported.
           default: true
           unknown: false
